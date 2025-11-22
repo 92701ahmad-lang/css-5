@@ -1,0 +1,26 @@
+li {
+  display: inline;
+  font-size: 20px;
+  margin: 25px;
+   
+}
+.navbar {
+  text-align: left;
+}
+.navbar {
+  background-color: black;
+ padding-bottom: 5px;
+  padding-top: 5px;
+}
+.main-title {
+  font-size: 40px;
+}
+a {
+  color: white;
+}
+.sub-title {
+  font-size: 20px;
+}
+header {
+  background-color: lightgray;
+}
